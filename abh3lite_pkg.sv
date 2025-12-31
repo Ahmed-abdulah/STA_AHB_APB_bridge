@@ -1,0 +1,28 @@
+package ahb3lite_pkg;
+  localparam logic [1:0] HTRANS_IDLE   = 2'b00;
+  localparam logic [1:0] HTRANS_BUSY   = 2'b01;
+  localparam logic [1:0] HTRANS_NONSEQ = 2'b10;
+  localparam logic [1:0] HTRANS_SEQ    = 2'b11;
+  localparam logic [2:0] HSIZE_BYTE   = 3'b000;  
+  localparam logic [2:0] HSIZE_HWORD  = 3'b001;
+  localparam logic [2:0] HSIZE_WORD   = 3'b010;  
+  localparam logic [2:0] HSIZE_DWORD  = 3'b011;
+  localparam logic [2:0] HSIZE_B128   = 3'b100;  
+  localparam logic [2:0] HSIZE_B256   = 3'b101;
+  localparam logic [2:0] HSIZE_B512   = 3'b110;  
+  localparam logic [2:0] HSIZE_B1024  = 3'b111;
+  localparam logic [2:0] HBURST_SINGLE = 3'b000;
+  localparam logic [2:0] HBURST_INCR   = 3'b001;
+  localparam logic [2:0] HBURST_WRAP4  = 3'b010;
+  localparam logic [2:0] HBURST_INCR4  = 3'b011;
+  localparam logic [2:0] HBURST_WRAP8  = 3'b100;
+  localparam logic [2:0] HBURST_INCR8  = 3'b101;
+  localparam logic [2:0] HBURST_WRAP16 = 3'b110;
+  localparam logic [2:0] HBURST_INCR16 = 3'b111;
+  localparam logic HRESP_OKAY  = 1'b0;
+  localparam logic HRESP_ERROR = 1'b1;
+  localparam logic [3:0] HPROT_DATA        = 4'b0001;
+  localparam logic [3:0] HPROT_PRIVILEGED  = 4'b0010;
+  localparam logic [3:0] HPROT_BUFFERABLE  = 4'b0100;
+  localparam logic [3:0] HPROT_CACHEABLE   = 4'b1000;
+endpackage : ahb3lite_pkg
